@@ -32,8 +32,8 @@
 | Kernel | Description | Status |
 |--------|-------------|--------|
 | **Flash Attention** | Memory-efficient attention with online softmax | ✅ Working |
-| **LayerNorm** | Fused layer normalization (fwd + bwd) | 🚧 In Progress |
-| **GEMM + SiLU** | Fused matrix multiply with SiLU activation | 🚧 In Progress |
+| **LayerNorm** | Fused layer normalization (fwd + bwd) | ✅ Working |
+| **GEMM + SiLU** | Fused matrix multiply with SiLU activation | ✅ Working |
 
 ## Quick Start
 
